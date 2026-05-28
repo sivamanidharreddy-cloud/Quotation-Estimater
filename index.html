@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI-Powered Quotation Estimator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>AI-Powered Quotation Estimator</h1>
+
+    <label>Client Name</label>
+    <input type="text" id="client" placeholder="Enter client name">
+
+    <label>Video Duration</label>
+    <select id="duration">
+      <option value="5000">1-3 Minutes</option>
+      <option value="10000">3-5 Minutes</option>
+      <option value="20000">5-10 Minutes</option>
+    </select>
+
+    <label>Project Type</label>
+    <select id="projectType">
+      <option value="5000">Advertisement</option>
+      <option value="10000">Short Film</option>
+      <option value="15000">Corporate Video</option>
+      <option value="20000">Music Video</option>
+    </select>
+
+    <label>VFX Complexity</label>
+    <select id="vfx">
+      <option value="5000">Low</option>
+      <option value="15000">Medium</option>
+      <option value="30000">High</option>
+    </select>
+
+    <label>Dubbing Languages</label>
+    <select id="language">
+      <option value="1">1 Language</option>
+      <option value="2">2 Languages</option>
+      <option value="3">3+ Languages</option>
+    </select>
+
+    <label>Delivery Deadline</label>
+    <select id="delivery">
+      <option value="0">Normal</option>
+      <option value="10000">Urgent</option>
+    </select>
+
+    <button onclick="calculateQuote()">
+      Generate AI Estimate
+    </button>
+
+    <div class="result" id="result">
+      Estimated quotation will appear here
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
